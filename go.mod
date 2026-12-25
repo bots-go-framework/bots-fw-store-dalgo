@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/bots-go-framework/bots-fw-store v0.14.2
 	github.com/dal-go/dalgo v0.105.6
-	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
+	github.com/dal-go/record v0.1.6-0.20261210040430-527cde3a64d9
 )
 
 require (
